@@ -35,3 +35,13 @@ Jaber Al Hossain and BoHung Kim
 [Published Article](https://doi.org/10.1016/j.icheatmasstransfer.2026.111885) | [Accepted Manuscript (PDF)](https://jaber-al-hossain.github.io/2026_ICHMT_Hossain.pdf)
 
 ---
+
+### Scale Effect on Simple Liquid Transport through a Nanoporous Graphene Membrane
+
+**Jaber Al Hossain** and BoHung Kim
+
+*Langmuir*, 37 (21), 6498–6509 (2021).
+
+[Published Article](https://doi.org/10.1021/acs.langmuir.1c00643) | [Accepted Manuscript (PDF)](https://jaber-al-hossain.github.io/2021_Langmuir_Hossain.pdf)
+
+---
