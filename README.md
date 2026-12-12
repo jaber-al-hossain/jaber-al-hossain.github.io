@@ -26,3 +26,12 @@ Jaber Al Hossain and BoHung Kim
 
 ---
 
+### From continuum Couette flow to occupancy-controlled single-file shear transport in sub-1-nm channel
+
+**Jaber Al Hossain** and BoHung Kim
+
+*International Communications in Heat and Mass Transfer*, 178, 111885 (2026).
+
+[Published Article](https://doi.org/10.1016/j.icheatmasstransfer.2026.111885) | [Accepted Manuscript (PDF)](https://jaber-al-hossain.github.io/2026_ICHMT_Hossain.pdf)
+
+---
