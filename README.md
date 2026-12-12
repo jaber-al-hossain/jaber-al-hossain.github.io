@@ -5,3 +5,11 @@ Postdoctoral Researcher (InnoCORE Fellow), UNIST
 ## Research Publications
 
 Academic publications and author accepted manuscripts in nanofluidics, molecular dynamics, and multiscale transport phenomena.
+
+### The validity of the continuum modeling limit in a single pore flows to the molecular scale
+
+Jaber Al Hossain and BoHung Kim
+
+*Physical Chemistry Chemical Physics*, 25, 24919–24929 (2023).
+
+[Published Article](https://doi.org/10.1039/D3CP02488A) | [Accepted Manuscript (PDF)](https://jaber-al-hossain.github.io/2023_PCCP_Hossain.pdf)
