@@ -1,2 +1,7 @@
-# jaber5723.github.io
-Academic publications and accepted manuscripts of Dr. Jaber Al Hossain.
+# Jaber Al Hossain, Ph.D.
+
+Postdoctoral Researcher (InnoCORE Fellow), UNIST
+
+## Research Publications
+
+Academic publications and author accepted manuscripts in nanofluidics, molecular dynamics, and multiscale transport phenomena.
