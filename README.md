@@ -13,3 +13,16 @@ Jaber Al Hossain and BoHung Kim
 *Physical Chemistry Chemical Physics*, 25, 24919–24929 (2023).
 
 [Published Article](https://doi.org/10.1039/D3CP02488A) | [Accepted Manuscript (PDF)](https://jaber-al-hossain.github.io/2023_PCCP_Hossain.pdf)
+
+---
+
+### Unveiling unique ion transport mechanisms in nanopores beyond the continuum framework
+
+**Jaber Al Hossain** and BoHung Kim
+
+*Desalination*, 614, 119162 (2025).
+
+[Published Article](https://doi.org/10.1016/j.desal.2025.119162) | [Accepted Manuscript (PDF)](https://jaber-al-hossain.github.io/2025_Desalination_Hossain.pdf)
+
+---
+
